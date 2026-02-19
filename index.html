@@ -1,12 +1,83 @@
 <!doctype html>
-<html lang="en">
+<html lang="hu">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI Medical Vision</title>
   </head>
+
   <body>
-    <h1>AI Medical Vision</h1>
-    <p>My first step: HTML → JS → React</p>
+    <header>
+      <nav aria-label="Fő navigáció">
+        <a href="#top" aria-label="Ugrás a tetejére">AI Medical Vision</a>
+        <ul>
+          <li><a href="#use-cases">Use cases</a></li>
+          <li><a href="#how-it-works">Hogyan működik</a></li>
+          <li><a href="#safety">Biztonság</a></li>
+          <li><a href="#contact">Kapcsolat</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section aria-labelledby="hero-title">
+        <h1 id="hero-title">AI Medical Vision</h1>
+        <p>
+          Kísérleti landing page, ahol HTML → JS → React sorrendben építek fel egy
+          demót orvosi képfeldolgozás témában.
+        </p>
+
+        <p>
+          <a href="#contact">Kapcsolat</a>
+          ·
+          <a href="#safety">Fontos figyelmeztetés</a>
+        </p>
+      </section>
+
+      <section id="use-cases" aria-labelledby="use-cases-title">
+        <h2 id="use-cases-title">Use cases</h2>
+        <p>Példák, amiket egy ilyen rendszer (elméletben) tudna támogatni:</p>
+        <ul>
+          <li>Röntgen (X-ray) előszűrés / triage</li>
+          <li>Bőrképek elváltozásainak vizuális osztályozása</li>
+          <li>Szemfenék (retina) képek elemzése</li>
+          <li>Patológiai metszetek (digitális mikroszkópia) támogatása</li>
+        </ul>
+      </section>
+
+      <section id="how-it-works" aria-labelledby="how-it-works-title">
+        <h2 id="how-it-works-title">Hogyan működik</h2>
+        <ol>
+          <li>A felhasználó feltölt egy képet.</li>
+          <li>A rendszer előfeldolgozza (méret, normalizálás).</li>
+          <li>Egy modell valószínűségeket ad lehetséges címkékre.</li>
+          <li>Az eredményt UI-ban megjelenítjük (később JS/React).</li>
+        </ol>
+      </section>
+
+      <section id="safety" aria-labelledby="safety-title">
+        <h2 id="safety-title">Biztonság és disclaimer</h2>
+        <p>
+          Ez a projekt <strong>tanulási célú</strong>. Nem orvosi eszköz, nem ad
+          diagnózist, és nem helyettesít egészségügyi szakembert.
+        </p>
+        <p>
+          Valós egészségügyi döntéseket kizárólag hiteles orvosi vizsgálat alapján
+          szabad meghozni.
+        </p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Kapcsolat</h2>
+        <p>
+          Itt később lesz kontakt (pl. GitHub profil link, email, űrlap). Most elég
+          annyi, hogy a projekt publikus a GitHubon.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span>2026</span> AI Medical Vision — tanuló projekt.</p>
+    </footer>
   </body>
 </html>
